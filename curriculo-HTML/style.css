@@ -5,7 +5,9 @@ header{
     font-size: 25px;
     color: rgb(255, 255, 255);
 }
-
+a{
+    text-decoration: none;
+}
 img{
     width: 200px;
     height: 200px;
@@ -31,4 +33,5 @@ footer{
     text-align: center;
     background-color: #4a90e2;
     padding: 1px;
+
 }
